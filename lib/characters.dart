@@ -21,7 +21,7 @@ class Warrior extends Character {
 
   @override
   String toString() {
-    return '⚔️ Воин $name (броня: $armor)';
+    return '⚔️ Воин $name (брони: $armor)';
   }
 }
 
@@ -62,7 +62,7 @@ class Archer extends Character {
     bool isCrit = Random().nextDouble() < critChance;
     int base = 10 + Random().nextInt(11);
     if (isCrit) {
-      print('💥 Критический удар!');
+      print(' 💥 Критический удар!');
       return (base * 2.5).round();
     }
     return base;

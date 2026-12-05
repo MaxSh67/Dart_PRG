@@ -1,3 +1,4 @@
+
 import 'dart:math';
 
 abstract class Character {
@@ -27,7 +28,7 @@ abstract class Character {
   }
 
   void describe() {
-    print('$this ${hpBar}');
+    print('$name $hpBar');
   }
 
   @override
